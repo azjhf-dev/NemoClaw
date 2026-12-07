@@ -1,3 +1,10 @@
+> **Fork notice (azjhf-dev):** this fork adds an all-in-one beginner installer for
+> Hermes Agent with NVIDIA NIM (hosted) and guardrails in
+> [`hermes-nim-noob/`](hermes-nim-noob/GUIDE.md). Upstream is
+> [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw), pinned at release v0.1.0.
+> See [FORK.md](FORK.md). Everything below is the upstream README.
+
+---
 <!--
   SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
   SPDX-License-Identifier: Apache-2.0
